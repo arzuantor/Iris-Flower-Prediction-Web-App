@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Iris Input Form</title>
+    <style>
+        body {
+            background-color: #f0f8ff; /* light blue background */
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .form-container {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Enter Iris Flower Features</h2>
+        <form action="/predict" method="post">
+            <label>sepal length:</label>
+            <input type="text" name="sepal_length">
+
+            <label>sepal width:</label>
+            <input type="text" name="sepal_width">
+
+            <label>petal length:</label>
+            <input type="text" name="petal_length">
+
+            <label>petal width:</label>
+            <input type="text" name="petal_width">
+            
+
+            <input type="submit" value="Submit">
+        </form>
+        <h3 style="color: blueviolet;">
+            {{prediction_data}}
+        </h3>
+    </div>
+</body>
+</html>
